@@ -1,0 +1,7 @@
+Model,Test,p-value
+Linear Regression,Breusch-Godfrey (lag=1),0.00012033610779516049
+Linear Regression,Jarque-Bera,6.1259533298263065e-30
+Linear Regression,White Test,0.6444025082446566
+ARIMAX,Ljung-Box (Lag 6),0.996809149880284
+ARIMAX,Ljung-Box (Lag 12),0.11252759397463781
+ARIMAX,Ljung-Box (Lag 24),0.3907949051280032

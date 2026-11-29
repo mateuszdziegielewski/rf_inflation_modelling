@@ -1,28 +1,28 @@
 Dataset,Forecast Window,Model,MAE,RMSE,MAPE
-data_clean_1,2023,Linear Regression,5.5767,6.0897,0.4702
-data_clean_1,2023,Auto ARIMAX,4.6483,5.6621,0.5752
-data_clean_1,2023,Random Forest,1.9629,2.1508,0.1799
-data_clean_1,2024,Linear Regression,2.1541,2.7618,0.5086
-data_clean_1,2024,Auto ARIMAX,1.8834,2.0602,0.6496
-data_clean_1,2024,Random Forest,3.7887,4.0959,1.2688
-data_clean_1,2025,Linear Regression,1.1689,1.2804,0.3444
-data_clean_1,2025,Auto ARIMAX,1.2368,1.5018,0.4274
-data_clean_1,2025,Random Forest,0.7158,0.7458,0.215
-data_clean_2,2023,Linear Regression,5.4276,5.9807,0.4538
-data_clean_2,2023,Auto ARIMAX,4.6611,5.6738,0.5765
-data_clean_2,2023,Random Forest,2.505,2.7758,0.216
-data_clean_2,2024,Linear Regression,3.1338,3.8751,0.7595
-data_clean_2,2024,Auto ARIMAX,1.481,1.7625,0.5297
-data_clean_2,2024,Random Forest,3.7118,3.9388,1.2398
-data_clean_2,2025,Linear Regression,1.2216,1.3625,0.372
-data_clean_2,2025,Auto ARIMAX,1.106,1.3362,0.3811
-data_clean_2,2025,Random Forest,0.6619,0.7976,0.2225
-data_clean_3,2023,Linear Regression,5.6,6.1215,0.4716
-data_clean_3,2023,Auto ARIMAX,4.6736,5.6902,0.5781
-data_clean_3,2023,Random Forest,2.7332,2.9465,0.2431
-data_clean_3,2024,Linear Regression,3.1141,3.8543,0.7542
-data_clean_3,2024,Auto ARIMAX,1.4822,1.7636,0.53
-data_clean_3,2024,Random Forest,3.2215,3.4327,1.084
-data_clean_3,2025,Linear Regression,1.2369,1.3836,0.3785
-data_clean_3,2025,Auto ARIMAX,1.1048,1.3353,0.3808
-data_clean_3,2025,Random Forest,0.802,0.9538,0.2685
+data_clean_1,2023,Linear Regression,5.7788,6.8544,0.7014
+data_clean_1,2023,ARIMAX,4.6603,5.685,0.5772
+data_clean_1,2023,Random Forest,0.8867,1.3425,0.0693
+data_clean_1,2024,Linear Regression,1.8435,2.0288,0.6165
+data_clean_1,2024,ARIMAX,1.5059,1.9649,0.5728
+data_clean_1,2024,Random Forest,4.6506,4.9156,1.5436
+data_clean_1,2025,Linear Regression,5.2598,5.8184,1.7271
+data_clean_1,2025,ARIMAX,1.2036,1.4571,0.4153
+data_clean_1,2025,Random Forest,0.7476,0.8103,0.2234
+data_clean_2,2023,Linear Regression,5.8753,6.9703,0.7132
+data_clean_2,2023,ARIMAX,4.7353,5.7795,0.5866
+data_clean_2,2023,Random Forest,2.6499,2.9196,0.2269
+data_clean_2,2024,Linear Regression,1.989,2.1266,0.5752
+data_clean_2,2024,ARIMAX,1.561,2.027,0.5927
+data_clean_2,2024,Random Forest,2.9877,3.2979,1.0277
+data_clean_2,2025,Linear Regression,5.4658,6.0265,1.7909
+data_clean_2,2025,ARIMAX,1.1584,1.4012,0.3995
+data_clean_2,2025,Random Forest,0.6223,0.7146,0.2002
+data_clean_3,2023,Linear Regression,5.8478,6.9458,0.7108
+data_clean_3,2023,ARIMAX,4.7293,5.7747,0.586
+data_clean_3,2023,Random Forest,2.8782,3.1022,0.2584
+data_clean_3,2024,Linear Regression,1.9728,2.104,0.573
+data_clean_3,2024,ARIMAX,1.5363,2.0094,0.585
+data_clean_3,2024,Random Forest,3.1649,3.3882,1.0685
+data_clean_3,2025,Linear Regression,5.5684,6.1522,1.8266
+data_clean_3,2025,ARIMAX,1.1348,1.3424,0.3866
+data_clean_3,2025,Random Forest,0.8534,0.9546,0.2756

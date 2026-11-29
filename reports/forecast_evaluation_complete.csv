@@ -1,0 +1,7 @@
+Category,Comparison or Model,Statistic,P-value,Result
+Diebold-Mariano (Classic),ARIMAX vs RF,0.7839,0.4331,No significant difference
+DM with HLN Correction,ARIMAX vs RF,0.7729,0.4448,No significant difference
+Wilcoxon Signed-Rank Test,ARIMAX vs RF,331.0,0.9814,No significant difference
+Block Bootstrap Test,ARIMAX vs RF,3.8938,0.324,No significant difference
+Block Bootstrap Test,Linear Regression vs RF,19.4437,0.0469,RF is better
+Model Confidence Set (MCS),Alpha = 0.05,,,"Superior Models: ARIMAX, Random Forest"

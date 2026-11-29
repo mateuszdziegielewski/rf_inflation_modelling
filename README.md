@@ -1,6 +1,6 @@
 # **Modelling Inflation with Random Forests**
 
-This repository contains the data, code and output of the study described in the paper **"Modelling Inflation with Random Forests"**.
+This repository contains the data, code and output of the study describe in the paper **"Modelling Inflation with Random Forests"**.
 
 ## **Abstract**
 
@@ -12,6 +12,6 @@ This repository contains the data, code and output of the study described in the
 
 * **Implications and recommendations:** The findings highlight that non-linear machine learning methods are vastly superior during structural shocks and stabilization periods. However, traditional models remain crucial as safe anchors during unexpected administrative interventions, strongly advocating for Ensemble Forecasting in modern central banking.
 
-* **Originality/value:** A novel aspect of this paper is the application of Random Forests in modelling Polish inflation data, combined with an investigation into the potential benefits of including the exchange rate and the level of foreign exchange reserves as explanatory variables.
+* **Originality/value:** : A novel aspect of this paper is the application of Random Forests in modelling Polish inflation data, combined with an investigation into the potential benefits of including the exchange rate and the level of foreign exchange reserves as explanatory variables.
 
 **Keywords:** inflation, econometric modelling, machine learning, random forests
