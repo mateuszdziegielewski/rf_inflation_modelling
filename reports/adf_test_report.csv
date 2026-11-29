@@ -7,3 +7,4 @@ Export,0.0000,Stationary
 Industry Production,0.0014,Stationary
 USDPLN,0.0013,Stationary
 USD Reserves,0.1068,Order 1 differencing
+Inflation_lag12,0.8746,Order 1 differencing
